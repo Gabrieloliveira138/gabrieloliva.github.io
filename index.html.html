@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bem Vindo!</title>
+
+<style>
+.floating img{
+
+position:fixed;
+bottom:-100px;
+
+width:80px;
+
+animation: floatBoy 12s linear infinite;
+
+opacity:0.8;
+
+}
+
+.floating img:nth-child(1){
+left:10%;
+animation-duration:12s;
+}
+
+.floating img:nth-child(2){
+left:30%;
+animation-duration:15s;
+}
+
+.floating img:nth-child(3){
+left:50%;
+animation-duration:10s;
+}
+
+.floating img:nth-child(4){
+left:70%;
+animation-duration:14s;
+}
+
+.floating img:nth-child(5){
+left:90%;
+animation-duration:11s;
+}
+
+@keyframes floatBoy{
+
+0%{
+transform:translateY(0);
+opacity:0;
+}
+
+20%{
+opacity:1;
+}
+
+80%{
+opacity:1;
+}
+
+100%{
+transform:translateY(-120vh);
+opacity:0;
+}
+
+}
+
+
+body{
+    background:black;
+    text-align:center;
+    padding-top:120px;
+    font-family:Arial,sans-serif;
+}
+
+h1{
+    color:#00ffff;
+    font-size:70px;
+
+    text-shadow:
+    0 0 5px #5eff00,
+    0 0 10px #ff2600,
+    0 0 20px #00ffff,
+    0 0 40px #2f00ff;
+
+    animation:neon 1s infinite alternate;
+}
+
+h2{
+    color:#f5f2f2;
+    font-size:30px;
+    margin-top:10px;
+
+    text-shadow:
+    0 0 5px #040a01,
+    0 0 10px #063eda,
+    0 0 20px #8400ff,
+    0 0 40px #ff00ea;
+
+    animation:neon 1s infinite alternate;
+}
+
+img{
+    border:4px solid;
+    border-image:linear-gradient(red,orange,yellow,green,blue,purple) 1;
+    margin:10px;
+}
+
+.main-img{
+    width:400px;
+}
+
+.small-img{
+    width:200px;
+}
+
+@keyframes neon{
+
+from{
+    text-shadow:
+    0 0 5px #1021b9ea,
+    0 0 10px #00ff40,
+    0 0 20px #ff0000,
+    0 0 40px #ff00ea;
+}
+
+to{
+    text-shadow:
+    0 0 2px #4400ff,
+    0 0 5px #6010ac,
+    0 0 10px #00ff00,
+    0 0 20px #ffc400;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+<div class="floating">
+
+<img src="https://media.tenor.com/V5QTscnErhwAAAAM/mauzymice-mauzy.gif">
+<img src="https://media.tenor.com/V5QTscnErhwAAAAM/mauzymice-mauzy.gif">
+<img src="https://media.tenor.com/V5QTscnErhwAAAAM/mauzymice-mauzy.gif">
+<img src="https://media.tenor.com/V5QTscnErhwAAAAM/mauzymice-mauzy.gif">
+<img src="https://media.tenor.com/V5QTscnErhwAAAAM/mauzymice-mauzy.gif">
+</div>
+<h1>🌹 Seja Bem vindo 🌹</h1>
+
+<a href="https://i.pinimg.com/736x/c8/a3/c3/c8a3c3fd01ef6eb4e8aa410df46ad2e3.jpg" target="_blank">
+<img class="main-img"
+src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDhhOHl4ZXM0MjNrZm03YTMwNDdsMWp5NmlteGdqbWpxMnV0ZGtkZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ki3b125P2eRDiCi4ug/giphy.gif">
+</a>
+
+<h2>Clique na imagem acima para acessar o site</h2>
+
+<div>
+
+<img class="small-img"
+src="https://media.tenor.com/4gGvgZx4VGwAAAAe/slow-blink-boykisser.png">
+
+<img class="small-img"
+src="https://i.pinimg.com/736x/6a/f3/3c/6af33ce6cf944497f03a6bd0f0ee4bd1.jpg">
+
+<img class="small-img"
+src="https://m.gjcdn.net/fireside-post-image/900/25176851-zhibkj6p-v4.webp">
+
+</div>
+</style>
+</body>
+</html>
